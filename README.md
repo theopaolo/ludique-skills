@@ -19,3 +19,7 @@ npx skills add theopaolo/ludique-skills --skill redaction-francaise
 ```
 
 Ou copier le dossier d'une skill dans `~/.claude/skills/` ou `~/.agents/skills/`.
+
+## Licence
+
+MIT, voir `LICENSE`.
