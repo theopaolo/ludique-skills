@@ -1,0 +1,8 @@
+{
+  "s01_situation": "Quand un élève révise ses cours avec un assistant comme ChatGPT, les réponses qu'il obtient sont issues de la mémoire de ChatGPT et des choses qu'il a aspirées sur internet. De par sa nature, on ne peut pas savoir d'où proviennent les réponses et les éventuelles erreurs qui peuvent s'y glisser sans que l'élève s'en rende compte.",
+  "s02_thot": "Tote, quant à lui, s'appuie uniquement sur les documents que vous lui partagez, vos cours et supports pédagogiques.",
+  "s03_exemple": "Par exemple, sur un cours d'histoire de l'art. Un élève demande qui a dessiné les entrées du métro de Paris. Tote va chercher dans vos documents, puis rédiger une réponse courte. Chaque phrase de la réponse renvoie vers le passage sourcé dans un cours. Une annotation cliquable permet à l'élève d'ouvrir la source complète.",
+  "s04_refus": "Un autre élève demande combien coûte l'entrée du musée d'Orsay. Vos documents n'en parlent pas. Tote le fait savoir, plutôt que de l'halluciner.",
+  "s05_produire": "Tote permet aussi de produire des parcours d'apprentissage, des fiches de révision et des quiz de révision à partir de vos cours. Les données restent en Europe, et l'établissement peut installer Tote sur ses propres serveurs.",
+  "s06_fin": "Tote prolonge votre travail sans vous remplacer. Vos élèves retrouvent votre cours le soir ou la veille d'un contrôle, quand vous n'êtes pas joignable."
+}

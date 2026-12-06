@@ -1,0 +1,47 @@
+<title>Thot en 90 secondes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* Layout: one reading column, the video first, the spoken text under it. */
+:root {
+  --bg: #f5f2ec;
+  --surface: #fdfcfa;
+  --line: #c9c2b8;
+  --fg: #1c1815;
+  --muted: #6b6460;
+  --accent: #f0c835;
+  --font: "Atkinson Hyperlegible", ui-sans-serif, system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #1c1815; --surface: #26211d; --line: #4a433d; --fg: #f5f2ec; --muted: #b3aaa2; --accent: #f0c835; color-scheme: dark }
+}
+:root[data-theme="dark"] { --bg: #1c1815; --surface: #26211d; --line: #4a433d; --fg: #f5f2ec; --muted: #b3aaa2; --accent: #f0c835; color-scheme: dark }
+body {
+  background: var(--bg); color: var(--fg); font: 1.0625rem/1.6 var(--font);
+  padding-block: 2rem 3rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+main { max-width: 60rem; margin: 0 auto; display: grid; gap: 1.5rem }
+h1 { font-size: 1.75rem; line-height: 1.15; margin: 0; text-wrap: balance }
+h1::after { content: ""; display: block; width: 3rem; height: 4px; background: var(--accent); margin-top: .75rem }
+.lead { margin: 0; max-width: 40rem; color: var(--muted) }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: var(--surface); border: 1px solid var(--line); border-radius: 4px }
+h2 { font-size: 1.125rem; margin: 0 }
+.text { max-width: 40rem; display: grid; gap: .75rem }
+.text p { margin: 0 }
+</style>
+<main>
+  <h1>Thot en 90 secondes</h1>
+  <p class="lead">Un assistant qui répond à vos élèves à partir de vos documents, et qui cite le passage sur lequel il s'appuie.</p>
+  <video src="pitch.mp4" poster="poster.jpg" controls preload="metadata"></video>
+  <section class="text">
+    <h2>Le texte de la vidéo</h2>
+    <p>Quand un élève révise avec un assistant comme ChatGPT, il obtient une réponse rapide et bien écrite. Cet assistant puise dans tout ce qu'il a lu sur Internet. Personne ne sait donc d'où vient chaque phrase, et une erreur peut s'y glisser sans prévenir.</p>
+    <p>Thot part de vos documents, et d'eux seuls. Vous déposez vos cours, vos supports et vos images. Ensuite vous les certifiez. Un document sert aux réponses seulement quand il est certifié.</p>
+    <p>Voici un exemple, sur un cours d'histoire de l'art. Un élève demande qui a dessiné les entrées du métro de Paris. Thot cherche dans vos documents, puis il rédige une réponse courte. Chaque phrase porte un renvoi vers sa source. L'élève clique sur ce renvoi, et votre cours s'ouvre au passage cité.</p>
+    <p>Un autre élève demande combien coûte l'entrée du musée d'Orsay. Vos documents n'en parlent pas. Thot le dit, au lieu de deviner. Ces questions sans réponse vous sont utiles, parce qu'elles vous montrent ce qui manque à vos documents.</p>
+    <p>Vous gardez la main à chaque étape. Thot propose des fiches et des séries de questions à partir de vos cours. Vos élèves les voient seulement après votre relecture. Vous retrouvez leurs échanges dans votre espace. Les données restent en Europe, et l'établissement peut installer Thot sur ses propres serveurs.</p>
+    <p>Thot prolonge votre travail sans vous remplacer. Vos élèves retrouvent votre cours le soir ou la veille d'un contrôle, quand vous n'êtes pas joignable.</p>
+  </section>
+</main>
